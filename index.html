@@ -28,6 +28,12 @@
     <section class="panel">
       <h2>Generate a Beatmap</h2>
 
+      <div id="loggedOut">
+        <p>Sign in with GitHub to generate and download your beatmap.</p>
+        <a href="https://doremimis-api.magenmozeh1378.workers.dev/auth/login">Sign in with GitHub</a>
+      </div>
+      <p id="loggedIn" hidden>Signed in as <strong id="githubUsername"></strong>.</p>
+
       <form id="beatmapForm">
 
         <label for="audio">Upload Song</label>
