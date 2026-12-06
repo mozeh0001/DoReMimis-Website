@@ -632,7 +632,7 @@ form.addEventListener("submit", async event => {
     stage = "monitor";
 
     statusText.textContent =
-      "AI generation started! Checking progress...";
+      "Single-lane generation started! Checking progress...";
 
     console.log("Beatmap generation requested:", {
       uploadId: uploadData.uploadId,
